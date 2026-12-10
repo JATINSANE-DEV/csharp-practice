@@ -22,7 +22,7 @@ for(int i = 0; i<zoneSensors.Length; i++)
     }
 
     visibility = Math.Clamp(visibility, 0, 100);
-    string status = (visibility>=80)? "ALARM TRIGGERED!(Compromised)" : "GHOST MODE(UNDETECTED)";
+    string status = (visibility>=80)? "ALARM TRIGGERED!(Compromised!)" : "GHOST MODE(UNDETECTED)";
     Console.WriteLine($"Zone {i+1} [{zoneSensors[i]}] | Visibility : {visibility}% -> {status}");
 
 }
